@@ -1,0 +1,1 @@
+# Plano-de-Estudos-para-Iniciantes-em-Quality-Assurance-QA-
